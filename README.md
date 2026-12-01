@@ -101,4 +101,4 @@ APK появится в `app/build/outputs/apk/debug/app-debug.apk`.
 ## Автор
 
 <!-- Впишите имя и контакты -->
-Имя Фамилия — [GitHub](https://github.com/<ваш-логин>)
+Имя Фамилия — [GitHub](https://github.com/RyaenOsling)
