@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Тело совы (зелёное) -->
+    <path
+        android:fillColor="#58CC02"
+        android:pathData="M32,8 C18,8 10,18 10,36 C10,50 18,56 32,56 C46,56 54,50 54,36 C54,18 46,8 32,8 Z" />
+
+    <!-- Крылышко левое -->
+    <path
+        android:fillColor="#46A302"
+        android:pathData="M11,32 C9,38 9,46 16,49 C14,44 13,38 11,32 Z" />
+
+    <!-- Крылышко правое -->
+    <path
+        android:fillColor="#46A302"
+        android:pathData="M53,32 C55,38 55,46 48,49 C50,44 51,38 53,32 Z" />
+
+    <!-- Ножки оранжевые -->
+    <path
+        android:fillColor="#FF9600"
+        android:pathData="M24,54 C24,58 20,60 18,60 C21,60 26,59 26,54 Z" />
+    <path
+        android:fillColor="#FF9600"
+        android:pathData="M40,54 C40,58 44,60 46,60 C43,60 38,59 38,54 Z" />
+
+    <!-- Глаз левый (белок) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,30 A7,7 0 1,1 24,16 A7,7 0 1,1 24,30 Z" />
+
+    <!-- Глаз правый (белок) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30 A7,7 0 1,1 40,16 A7,7 0 1,1 40,30 Z" />
+
+    <!-- Зрачок левый -->
+    <path
+        android:fillColor="#1B1B1F"
+        android:pathData="M25,25 A3.5,3.5 0 1,1 25,18 A3.5,3.5 0 1,1 25,25 Z" />
+
+    <!-- Блик левого зрачка -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,20 A1.2,1.2 0 1,1 24,17.6 A1.2,1.2 0 1,1 24,20 Z" />
+
+    <!-- Зрачок правый -->
+    <path
+        android:fillColor="#1B1B1F"
+        android:pathData="M41,25 A3.5,3.5 0 1,1 41,18 A3.5,3.5 0 1,1 41,25 Z" />
+
+    <!-- Блик правого зрачка -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,20 A1.2,1.2 0 1,1 40,17.6 A1.2,1.2 0 1,1 40,20 Z" />
+
+    <!-- Клюв оранжевый -->
+    <path
+        android:fillColor="#FF9600"
+        android:pathData="M32,24 L36,31 L28,31 Z" />
+</vector>

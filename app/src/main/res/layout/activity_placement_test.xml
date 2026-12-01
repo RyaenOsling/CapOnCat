@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Прогресс теста -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+
+        <ProgressBar
+            android:id="@+id/progressPlacement"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="8dp"
+            android:layout_weight="1"
+            android:progressTint="@color/accent"
+            android:progressBackgroundTint="@color/card_stroke"
+            android:max="20" />
+
+        <TextView
+            android:id="@+id/tvPlacementCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="12dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Заголовок: «Placement Test» -->
+    <TextView
+        android:id="@+id/tvPlacementTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="Тест на уровень"
+        android:textColor="@color/accent"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Вопрос -->
+    <TextView
+        android:id="@+id/tvPlacementPrompt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <!-- Слово -->
+    <TextView
+        android:id="@+id/tvPlacementWord"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp"
+        android:textColor="@color/text_main"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!-- Варианты ответов -->
+    <LinearLayout
+        android:id="@+id/layoutPlacementOptions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnPOpt1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/text_main"
+            app:backgroundTint="@color/surface" />
+
+        <Button
+            android:id="@+id/btnPOpt2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/text_main"
+            app:backgroundTint="@color/surface" />
+
+        <Button
+            android:id="@+id/btnPOpt3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/text_main"
+            app:backgroundTint="@color/surface" />
+
+        <Button
+            android:id="@+id/btnPOpt4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/text_main"
+            app:backgroundTint="@color/surface" />
+    </LinearLayout>
+
+    <!-- Результат -->
+    <TextView
+        android:id="@+id/tvPlacementResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Пробел -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Кнопка «Дальше» -->
+    <Button
+        android:id="@+id/btnPlacementNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Дальше →"
+        android:textColor="@color/on_accent"
+        android:visibility="gone"
+        app:backgroundTint="@color/accent" />
+
+</LinearLayout>

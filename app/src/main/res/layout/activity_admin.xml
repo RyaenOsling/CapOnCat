@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"
+    android:fitsSystemWindows="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Режим администратора"
+        android:textColor="@color/text_main"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="Введите логин профиля и войдите под ним. Если профиля нет, он создастся с паролем 1234."
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp" />
+
+    <EditText
+        android:id="@+id/etProfile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Логин профиля"
+        android:inputType="textNoSuggestions"
+        android:maxLines="1"
+        android:textColor="@color/text_main"
+        android:textColorHint="@color/text_secondary" />
+
+    <Button
+        android:id="@+id/btnEnterProfile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Войти под профилем"
+        android:textColor="@color/on_accent"
+        app:backgroundTint="@color/accent" />
+
+    <Button
+        android:id="@+id/btnAdminExit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Выйти"
+        android:textColor="@color/on_accent"
+        app:backgroundTint="@color/danger" />
+</LinearLayout>

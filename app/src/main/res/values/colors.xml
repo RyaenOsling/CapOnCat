@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg">#FFF6E0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_main">#1B1B1F</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="accent">#1E8449</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="card_stroke">#1B1B1F</color>
+    <color name="avatar_placeholder">#BDBDBD</color>
+    <color name="danger">#D32F2F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="duo_green">#58CC02</color>
+    <color name="duo_green_shadow">#58A700</color>
+    <color name="duo_green_dark">#46A302</color>
+    <color name="duo_yellow">#FFC800</color>
+    <color name="duo_yellow_shadow">#E5A500</color>
+    <color name="duo_blue">#1CB0F6</color>
+    <color name="duo_blue_shadow">#1899D6</color>
+    <color name="duo_orange">#FF9600</color>
+    <color name="duo_orange_shadow">#E08500</color>
+    <color name="duo_gray">#E5E5E5</color>
+    <color name="duo_gray_shadow">#CECECE</color>
+    <color name="duo_gray_text">#AFAFAF</color>
+    <color name="duo_tile_bg">#FFFFFF</color>
+    <color name="duo_tile_stroke">#E5E5E5</color>
+    <color name="duo_tile_shadow">#D6D6D6</color>
+</resources>

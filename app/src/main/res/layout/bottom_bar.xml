@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/surface"
+    android:orientation="vertical">
+
+    <!-- Линия над панелью -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/card_stroke" />
+
+    <!-- 5 кнопок в стиле Duolingo: Главная, Задания, Словарь, Топ, Профиль -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tabMenu"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="🏠\nГлавная"
+            android:textColor="@color/text_main"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tabQuests"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="🎯\nЗадания"
+            android:textColor="@color/text_main"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tabDictionary"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="📖\nСловарь"
+            android:textColor="@color/text_main"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tabTop"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="🏆\nТоп"
+            android:textColor="@color/text_main"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tabProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="👤\nПрофиль"
+            android:textColor="@color/text_main"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="54dp"
+    android:height="54dp"
+    android:viewportWidth="54"
+    android:viewportHeight="54">
+    <!-- Лавровые листья слева -->
+    <path
+        android:fillColor="#58A700"
+        android:pathData="M14,38 C10,34 9,26 12,20 C14,24 16,30 18,34 Z" />
+    <path
+        android:fillColor="#58CC02"
+        android:pathData="M11,28 C8,22 9,14 14,10 C15,16 16,22 17,26 Z" />
+    <!-- Лавровые листья справа -->
+    <path
+        android:fillColor="#58A700"
+        android:pathData="M40,38 C44,34 45,26 42,20 C40,24 38,30 36,34 Z" />
+    <path
+        android:fillColor="#58CC02"
+        android:pathData="M43,28 C46,22 45,14 40,10 C39,16 38,22 37,26 Z" />
+    <!-- Кубок / трофей зелёный -->
+    <path
+        android:fillColor="#46A302"
+        android:pathData="M18,12 L36,12 C36,26 31,34 27,34 C23,34 18,26 18,12 Z" />
+    <path
+        android:fillColor="#58CC02"
+        android:pathData="M20,14 L34,14 C34,25 30,32 27,32 C24,32 20,25 20,14 Z" />
+    <!-- Ножка кубка -->
+    <path
+        android:fillColor="#46A302"
+        android:pathData="M25,34 L29,34 L29,42 L25,42 Z" />
+    <!-- Подставка кубка -->
+    <path
+        android:fillColor="#58CC02"
+        android:pathData="M20,42 L34,42 L34,46 L20,46 Z" />
+</vector>

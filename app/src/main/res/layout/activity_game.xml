@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <include layout="@layout/top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvCounter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp" />
+
+            <ProgressBar
+                android:id="@+id/progressGame"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:progressTint="@color/duo_green" />
+
+            <!-- Тип задания / подсказка -->
+            <TextView
+                android:id="@+id/tvPrompt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- Блок вопроса со словом и кнопкой озвучки -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingTop="12dp"
+                android:paddingBottom="20dp">
+
+                <!-- Кнопка воспроизведения звука (TTS) -->
+                <TextView
+                    android:id="@+id/btnSpeaker"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/btn_duo_blue_3d"
+                    android:gravity="center"
+                    android:text="🔊"
+                    android:textSize="30sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tvWord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/text_main"
+                    android:textSize="34sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Варианты ответа (для вопросов с выбором) -->
+            <LinearLayout
+                android:id="@+id/layoutOptions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/btnOpt1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="@color/text_main"
+                    app:backgroundTint="@color/surface"
+                    app:strokeColor="@color/card_stroke"
+                    app:strokeWidth="2dp" />
+
+                <Button
+                    android:id="@+id/btnOpt2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="@color/text_main"
+                    app:backgroundTint="@color/surface"
+                    app:strokeColor="@color/card_stroke"
+                    app:strokeWidth="2dp" />
+
+                <Button
+                    android:id="@+id/btnOpt3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="@color/text_main"
+                    app:backgroundTint="@color/surface"
+                    app:strokeColor="@color/card_stroke"
+                    app:strokeWidth="2dp" />
+
+                <Button
+                    android:id="@+id/btnOpt4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="@color/text_main"
+                    app:backgroundTint="@color/surface"
+                    app:strokeColor="@color/card_stroke"
+                    app:strokeWidth="2dp" />
+            </LinearLayout>
+
+            <!-- Конструктор предложений / Word Builder из карточек -->
+            <LinearLayout
+                android:id="@+id/layoutWordBuilder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Зона составленного ответа -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/layoutSelectedChips"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="54dp"
+                    android:padding="8dp"
+                    android:background="@drawable/card_bg"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="12dp"
+                    android:background="@color/card_stroke" />
+
+                <!-- Доступные слова для выбора -->
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/layoutAvailableChips"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp" />
+
+                <Button
+                    android:id="@+id/btnCheckBuilder"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Проверить"
+                    android:textColor="@color/on_accent"
+                    android:background="@drawable/btn_duo_green_rect_3d" />
+            </LinearLayout>
+
+            <!-- Поле ввода (для вопросов с написанием) -->
+            <LinearLayout
+                android:id="@+id/layoutInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/etAnswer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Ваш ответ"
+                    android:inputType="textNoSuggestions"
+                    android:maxLines="1"
+                    android:textColor="@color/text_main"
+                    android:textColorHint="@color/text_secondary" />
+
+                <Button
+                    android:id="@+id/btnCheck"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Проверить"
+                    android:textColor="@color/on_accent"
+                    android:background="@drawable/btn_duo_green_rect_3d" />
+            </LinearLayout>
+
+            <!-- Блок обратной связи с маскотом-реакцией -->
+            <LinearLayout
+                android:id="@+id/layoutFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingTop="12dp"
+                android:paddingBottom="8dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/ivFeedbackMascot"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:src="@drawable/cat_celebrate"
+                    android:contentDescription="Mascot Reaction"
+                    android:adjustViewBounds="true"
+                    android:layout_marginEnd="12dp" />
+
+                <TextView
+                    android:id="@+id/tvResult"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnNextQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Дальше"
+                android:textColor="@color/on_accent"
+                android:visibility="gone"
+                android:background="@drawable/btn_duo_green_rect_3d" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
